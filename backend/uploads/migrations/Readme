@@ -1,0 +1,9 @@
+# AI Math Tutor Backend
+
+FastAPI-based backend for AI Math Tutor application with Google Gemini integration.
+
+## Setup
+
+1. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
